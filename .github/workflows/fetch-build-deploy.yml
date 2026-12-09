@@ -6,7 +6,8 @@ on:
     branches:
       - master
   schedule:
-    - cron: '0 * * * *'
+    - cron: '11,53 0-23/2 * * *'
+    - cron: '23,41 1-23/2 * * *'
 
 jobs:
 
